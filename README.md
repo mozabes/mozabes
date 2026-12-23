@@ -2,7 +2,7 @@
 
 I'm a software engineer who builds graphics-heavy products for the web, and the libraries and design systems behind them.
 
-I work at Voxel51 on [FiftyOne](https://github.com/voxel51/fiftyone), an open source platform for curating, annotating and exploring visual AI data. My part is multimodal playback, annotation and the design system. [See my merged work](https://github.com/voxel51/fiftyone/pulls?q=author%3Amozabes+is%3Amerged).
+I work at Voxel51 on [FiftyOne](https://github.com/voxel51/fiftyone), an open source platform for curating, annotating and exploring visual AI data. My part is multimodal playback, annotation and the design system.
 
 Before that: the design system and 3D visualization at Applied Intuition, the Keyframes animation format at Facebook, and the rendering engine at Famous.
 
